@@ -11,13 +11,15 @@ Existem 3 fases:
 * Desenvolver rotina para posicionamento do equipamento,
 * Criar rotina para aquisição de informações de posicionamento,
 * Desenvolver o hardware necessário para comunicação do equipamento com o computador.
-
+*
 Exemplo de Equipamento Lokomat:
+*
 ![](https://db1.rehadat.de/rehadat/bilder/TC062000/tc062880.jpg)
-
+*
 Exemplo que Equipamento ZeroG:
+*
 ![](https://www.aretechllc.com/wp-content/uploads/2015/05/Regions-ZeroG-13.jpg)
-
+*
 
 Introdução ao Tema:
 A Lesão Medular Espinhal (LME) é uma disfunção extremamente incapacitante, na maioria das vezes causada por traumas em jovens adultos  (Chen et al, 2016) e é caracterizada por gerar alterações da motricidade e da sensibilidade superficial e profunda, além de provocar distúrbios neurovegetativos das partes do corpo localizadas abaixo do nível da lesão. A manifestação dessa condição se dá como paralisia, alteração do tônus muscular, alteração dos reflexos superficiais e profundos, perda das diferentes sensibilidades (tátil, dolorosa, de pressão, vibratória e proprioceptiva), perda de controle esfincteriano e alterações na termorregulação (Silverstein et al, 2019).
